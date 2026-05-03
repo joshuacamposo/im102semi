@@ -52,18 +52,12 @@ $username = $isLoggedIn ? $_SESSION['username'] : '';
 
     <!-- Features Section -->
     <div class="features">
+       
         <div class="feature-card">
-            <h3> Share Posts</h3>
-            <p>Create and share your thoughts, photos, and ideas with our community.</p>
+            <h3>Mao nani</h3>
+            <p>wanako kasabot ani.</p>
         </div>
-        <div class="feature-card">
-            <h3> Interact</h3>
-            <p>Like and comment on posts from other users to show your support.</p>
-        </div>
-        <div class="feature-card">
-            <h3> Connect</h3>
-            <p>View profiles and connect with users who share your interests.</p>
-        </div>
+        
     </div>
 
     <?php if ($isLoggedIn): ?>

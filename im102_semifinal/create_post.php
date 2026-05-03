@@ -48,7 +48,7 @@ $conn->close();
 
 <!-- Navigation Bar -->
 <nav class="navbar">
-    <h1>Social Media</h1>
+    <h1></h1>
     <div class="navbar-links">
         <span>Welcome, <?php echo htmlspecialchars($_SESSION['username']); ?>!</span>
         <a href="index.php">Home</a>

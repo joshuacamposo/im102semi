@@ -15,13 +15,13 @@ $username = $_SESSION['username'];
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Posts - Social Media Platform</title>
+    <title>Posts</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <nav class="navbar">
-    <h1>Social Media</h1>
+    <h1></h1>
     <div class="navbar-links">
         <span>Welcome, <?php echo htmlspecialchars($username); ?>!</span>
         <a href="index.php">Home</a>
